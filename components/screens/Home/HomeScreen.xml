@@ -6,17 +6,23 @@
             <Label
                 id="lblTitle"
                 text="Navegador Gratis Roku"
-                translation="[600,200]"
+                translation="[550,200]"
+            />
+            <Label
+                id="lblSubTitle"
+                text="Da Ok para comenzar"
+                translation="[550,240]"
             />
             <Button
                 id="btnStart"
                 text="Comenzar"
-                translation="[600,250]"
+                translation="[550,280]"
+                focusable="true"
             />
             <Label
                 id="lblVersion"
                 text="Versión 0.1.0"
-                translation="[600,300]"
+                translation="[550,380]"
             />
         </Group>
     </children>
