@@ -2,6 +2,22 @@
 <component name="HomeScreen" extends="Scene">
     <script type="text/brightscript" uri="HomeScreen.brs" />
     <children>
-        <Label id="lblTitle" text="Esta es la aplicación del Kevinsito" translation="[600,200]" />
+        <Group id="grpContent">
+            <Label
+                id="lblTitle"
+                text="Navegador Gratis Roku"
+                translation="[600,200]"
+            />
+            <Button
+                id="btnStart"
+                text="Comenzar"
+                translation="[600,250]"
+            />
+            <Label
+                id="lblVersion"
+                text="Versión 0.1.0"
+                translation="[600,300]"
+            />
+        </Group>
     </children>
 </component>
