@@ -2,7 +2,7 @@
 <component name="HomeScreen" extends="Scene">
     <script type="text/brightscript" uri="HomeScreen.brs" />
     <children>
-        <Group id="grpContent">
+        <Group id="homeView">
             <Label
                 id="lblTitle"
                 text="Navegador Gratis Roku"
@@ -25,5 +25,8 @@
                 translation="[550,380]"
             />
         </Group>
+        <BrowserView
+            id="browserView"
+            visible="false" />
     </children>
 </component>

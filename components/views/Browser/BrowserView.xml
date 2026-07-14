@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="BrowserView" extends="Group">
+    <script
+        type="text/brightscript"
+        uri="BrowserView.brs" />
+    <children>
+        <Label
+            id="lblBrowser"
+            text="Aquí irá el navegador"
+            translation="[550,200]" />
+    </children>
+</component>
