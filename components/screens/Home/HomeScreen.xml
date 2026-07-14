@@ -2,6 +2,6 @@
 <component name="HomeScreen" extends="Scene">
     <script type="text/brightscript" uri="HomeScreen.brs" />
     <children>
-        <Label text="Home Screen" />
+        <Label id="lblTitle" text="Esta es la aplicación del Kevinsito" translation="[600,200]" />
     </children>
 </component>
